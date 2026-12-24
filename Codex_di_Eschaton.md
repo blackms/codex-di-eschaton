@@ -39,6 +39,15 @@ Lasciate sul risguardo il nome del luogo e una cosa che potete vedere da lì. Sc
 | [XIII · La legge che cerchiamo](#c13) | Quale prova potrebbe riunire la fisica e le arti arcane? |
 | [Fogli di lavoro](#fogli) | Come si registra un fenomeno, un viaggio o un dissenso? |
 
+### I quaderni delle dimostrazioni
+
+Chi deve deliberare in fretta cerchi qui l’osservazione decisiva. Chi voglia contestarla apra il quaderno e controlli quali condizioni sono state ammesse nel calcolo.
+
+- **Forgia e fontane** · [Il campo e il lavoro di un incantesimo](Quaderni/Campo.md) · [La durata di una sospensione](Quaderni/Termodinamica.md)
+- **Osservatorio** · [Una stella a due distanze](Quaderni/Astrometria.md)
+- **Varchi** · [La tensione della sutura](Quaderni/Sutura.md) · [Il margine di un picosecondo](Quaderni/Rientro.md) · [I cicli fra tre mondi](Quaderni/Causalita.md)
+- **Biblioteca** · [La lanterna sul ponte](Quaderni/Risonanza.md)
+
 ### Le mani che scrivono
 
 In queste pagine si incontrano il vocabolario della Forgia e quello degli osservatori, i conti di chi studia il vuoto e le obiezioni di chi viaggia. La stessa parola può avere due usi. La *memoria* di una lega si interroga con un carico. Quella di un testimone si interroga con una domanda. Prima di trasferire una legge da un’arte all’altra, si stabilisca che cosa le due arti sappiano misurare in comune.
@@ -143,6 +152,18 @@ Il reintegro è l’apporto del Nucleo al volume scelto. Se il misuratore all’
 
 **Questione aperta.** Vogliamo confrontare un JA con il joule che si ricava da un lavoro meccanico. A tal fine occorrono una taratura e una misura indipendente delle perdite. Scrivere lo stesso nome sulle due scale non fissa il fattore di conversione. Anche la quota di energia del vuoto che contribuisce alla curvatura gravitazionale resta da determinare. La domanda sul peso della camera è ancora aperta.
 
+### La riserva che il densimetro non vede
+
+Si osservino insieme il campo coerente e lo strumento che vi attinge. Siano $H$ l’energia del primo in unità di modello, $s$ la conversione in joule e $F$ l’energia libera dello strumento in joule. Chiamiamo riserva complessiva $\mathcal{F}=sH+F$. Nel caso isotermo, purché lo scambio fra strumento e campo avvenga come lavoro e tutta l’alimentazione esterna sia conteggiata in $R$, si ottiene
+
+$$
+W_{\mathrm{utile}}+T\Sigma=R+\mathcal{F}_{\mathrm{inizio}}-\mathcal{F}_{\mathrm{fine}}.
+$$
+
+La produzione complessiva di entropia $\Sigma$ è non negativa. Se a fine ciclo la riserva è tornata al valore di partenza, il lavoro utile non può superare quanto è entrato. Al ritorno di un incantatore che assicuri di aver ripristinato il campo, la domanda giusta è «Che cosa segna ora lo strumento che hai usato?».
+
+Nel [quaderno del campo](Quaderni/Campo.md) si ricava il conto seguendo, passo per passo, i due lati dello scambio.
+
 ### In quale senso si dice infinito
 
 Tre affermazioni vanno tenute in registri distinti. Una misura locale dà una densità finita. La costituzione di KZ-01 prevede che, a ogni nuovo prelievo, il potenziale torni disponibile. Infine certi costrutti estesi possono cercare altre sorgenti in universi adiacenti, alle condizioni del capitolo IX.
@@ -172,6 +193,24 @@ $$
 $$
 
 Questa scrittura indica il termine che ci manca. Due prove nelle medesime condizioni iniziali, di cui una lasciata libera, permettono di stimare all’inizio la differenza $G\thinspace{}a$. Per ricostruire $G$ occorre variare i comandi noti e gli stati di partenza. Nel bicchiere si possono misurare la massa d’acqua e la temperatura. Se il praticante chiede un volume preciso, un’acqua più calda può soddisfare il comando con una massa diversa.
+
+### Il primo termine che sappiamo ricostruire
+
+**Ipotesi.** Si scelga una porzione di campo che oscilla in modo coerente. A ogni cella del cristallo si associno due letture $q_i,p_i$, che insieme determinano intensità e fase. Chiamiamo $r_i=q_i^2+p_i^2$ l’intensità e $K$ la matrice simmetrica dei legami fra celle. In unità ridotte un candidato per l’energia è
+
+$$
+H=\frac12(q^\top Kq+p^\top Kp)+\frac{g}{4}\sum_i r_i^2.
+$$
+
+Il primo termine accoppia le celle. Il secondo modifica la risposta di ciascuna al crescere dell’intensità. Se una misura registra soltanto $r_i$, due cristalli che appaiono ugualmente accesi possono scambiare intensità in versi opposti.
+
+Si misurino entrambe le letture prima e dopo un intervallo $h>0$. Sia $(D_q,D_p)$ il gradiente discreto definito nel [quaderno della Forgia](Quaderni/Campo.md). Per le equazioni adottate in quel quaderno il comando efficace è determinato univocamente.
+
+$$
+f_q=\frac{\Delta q}{h}-D_p,\qquad f_p=\frac{\Delta p}{h}+D_q.
+$$
+
+Ora possiamo chiedere a tre praticanti di eseguire lo stesso incanto e confrontare i loro comandi. Resta da scoprire come un’intenzione produca quel comando. Una misura a incanto concluso e una previsione prima del gesto sono due risultati diversi.
 
 ### Tre fenomeni elementali
 
@@ -222,6 +261,16 @@ $$
 Per esempio, su una base di due unità astronomiche, uno spostamento complessivo di due decimi di secondo d’arco vale circa $9{,}7\times10^{-7}$ radianti. La stella dista allora poco più di due milioni di unità astronomiche, circa dieci parsec. La luce raccolta oggi ne partì quasi trentatré anni fa.
 
 Due stelle gemelle possono apparire come un solo punto. Se una delle due perde luminosità, il centro della luce si sposta verso la compagna. In un sistema ternario il punto può cambiare direzione ogni volta che una delle tre stelle prende il sopravvento sulle altre due. Conviene conservare accanto a ogni posizione anche la luminosità misurata e ripetere le osservazioni. Una carta che riporti soltanto la media può aver cancellato la migliore testimonianza della presenza di una compagna.
+
+### La terza osservazione
+
+Quando la stella si muove, due misure possono attribuire alla distanza quello che appartiene al moto. Si registrino tre posizioni $y$ a intervalli uguali. Per una terna qualsiasi poniamo $D(y)=y_{-1}-2y_0+y_1$. Se lo strumento è calibrato e il moto proprio uniforme, la differenza seconda elimina posizione iniziale e deriva. Rimane il contributo della parallasse $p$ moltiplicata per il fattore geometrico noto $P$.
+
+$$
+D(y)=pD(P).
+$$
+
+Se $D(P)=0$, le tre osservazioni lasciano ancora la distanza indeterminata. Se la geometria è favorevole ma il pavimento si inclina con il moto della nave, si conservi anche il quasar nell’angolo del campo. Al [collaudo di AXIOM](Quaderni/Astrometria.md) quell’angolo decide fra dieci e venti parsec.
 
 ### Dalle nebulose alle rocce
 
@@ -470,6 +519,16 @@ $$
 
 **Misura.** Si confrontano le distanze interne ai due intorni punto per punto. Un solo diametro uguale può nascondere una differenza nella lunghezza delle circonferenze. Occorre far coincidere le metriche indotte sulla giunzione. Si confrontano poi le curvature estrinseche, che descrivono come le sezioni sono immerse nei rispettivi spaziotempi. Secondo le condizioni di Darmois–Israel, un salto di curvatura estrinseca richiede una distribuzione di energia e tensioni sulla sutura.
 
+### Due raccordi dello stesso peso geometrico
+
+In una base ortonormale comune sia $X$ il salto della curvatura estrinseca e sia $t$ la sua traccia. Per il taglio spaziale, con la normale temporale orientata come nel [quaderno della sutura](Quaderni/Sutura.md), la tensione ridotta è $Y=X-tI$. La somma dei quadrati delle sue componenti soddisfa
+
+$$
+\lVert Y\rVert_F^2=\lVert X\rVert_F^2+t^2.
+$$
+
+Due rilievi possono dare la medesima norma del salto e richiedere tensioni diverse. Se si adotta il costo quadratico proposto nel quaderno, l’esempio di una cella dà otto JA in un caso e ventiquattro nell’altro. La differenza fra i due preventivi è tutta nella traccia. La legge di costo va ancora tarata.
+
 **Questione aperta.** Il raccordo geometrico indica quali tensioni occorrano. Resta da determinare quanto mana richieda produrle in ciascun caso. Un passaggio riuscito in una piazza a mezzogiorno lascia dunque da verificare l’adiacenza nella stessa piazza al tramonto.
 
 [↑ Tavola delle materie](#tavola)
@@ -504,6 +563,16 @@ Il modello continuo si arresta alla scala di Planck, circa $5{,}39\times10^{-44}
 Se per tutto il picosecondo mancasse la luce riflessa dal viso, su un tempo di integrazione visiva di $15\thinspace{}\mathrm{ms}$ la frazione di luce perduta a illuminazione costante sarebbe $\varepsilon/\tau_{\mathrm{vis}}\simeq6{,}7\times10^{-11}$. La stima suggerisce un’assenza impercettibile a un occhio umano nelle condizioni considerate. Altri sensi e altri strumenti hanno tempi di risposta propri.
 
 **Ipotesi.** Nella sutura conservativa la massa gravitazionale e la carica elettrica netta restano invariate dal lato di $A$ fra partenza e rientro. Dove è definita la massa ADM, scriviamo $\Delta M_{\mathrm{ADM}}=0$. Il silenzio della stanza e la continuità dell’immagine, da soli, non bastano a provarlo.
+
+### Un micrometro decide il rientro
+
+A un picosecondo il raggio disponibile è esattamente $299{,}792458$ micrometri nel modello piatto. Si aggiunga alla distanza prevista un’incertezza di posizione, ammessa in ogni direzione entro una palla di raggio $\rho$. La garanzia per **tutti** gli scarti ammessi equivale a
+
+$$
+\lVert\Delta\mathbf r_A\rVert+\rho<c\varepsilon.
+$$
+
+Il caso peggiore si realizza lungo il prolungamento dello spostamento. Con componenti di sessanta, ottanta e duecentoquaranta micrometri, la distanza è duecentosessanta. Trentanove micrometri di incertezza passano la prova. Quaranta la falliscono. Il [quaderno del rientro](Quaderni/Rientro.md) mostra anche che cosa cambia passando a un osservatore in moto.
 
 ### Il registro delle visite
 
@@ -631,6 +700,14 @@ $$
 
 Con $p=0{,}01$ e $N=70$ si otterrebbe circa il 50,5%. Sono valori d’esempio. Settanta tentativi di ridisegnare lo stesso ricordo potrebbero contare per uno. Per estendere il risultato alle opere di un’intera cultura occorrerebbe stimare come variano $p$ e $N$ da un’opera all’altra e verificare l’indipendenza degli episodi.
 
+### La lanterna sulla terza arcata
+
+Due persone possono scoprire che i loro ricordi concordano. Per sapere se una delle due possa *trasmettere una scelta nuova*, si sorteggi in un mondo se accendere una lanterna e si chieda nell’altro di registrarne lo stato prima del confronto.
+
+Se si ammette uno stato quantistico comune e soltanto operazioni locali in B con tutti gli esiti inclusi, la matrice ridotta in A rimane identica. Una scelta in B non può cambiare le probabilità di lettura in A con quel solo meccanismo. Chi invoca la risonanza per spiegare un vero segnale deve aggiungere un’interazione e dichiarare come misurarla.
+
+Il [quaderno della lanterna](Quaderni/Risonanza.md) confronta questo limite con un canale ipotetico in cui l’errore di percezione è uno su dieci e quello indipendente di trascrizione uno su cinque. Per una lanterna accesa o spenta con pari probabilità il miglior risultato medio in quel modello è trentasette risposte corrette su cinquanta.
+
 ### I tre disegni
 
 Un filologo che ritrovi il ponte in cento libri comincerà col cercare l’edizione da cui discendono. Se tutti riproducono la stessa tavola, ha cento esemplari di una sola testimonianza. Proprio la copia gli offre però un modo per indagare se, insieme all’immagine, si trasmetta una debole firma topologica di B.
@@ -651,7 +728,13 @@ $$
 
 L’illustratrice potrebbe allora ricordare il ponte pur senza disporre del mana per raggiungerlo. Resta da determinare quale costo sostenga ciascun mondo. Una firma riconoscibile restringerebbe la ricerca alle destinazioni compatibili. Restano da verificare l’adiacenza descritta nel capitolo IX e le condizioni di transito del capitolo X. Il libro lascia indeterminata l’ora d’arrivo. Per ritrovare casa in $x_n+\varepsilon$ occorre ancora un ancoraggio di fase come l’intreccio di Mira.
 
-**Questione aperta.** Nelle visite successive allo stesso B si entra sempre dopo l’ultima uscita. Ma già alla prima visita, se un viaggiatore consegnasse ai muratori il disegno come progetto del ponte da cui quel disegno deriva, chi avrebbe progettato il ponte? Proponiamo di escludere ogni concatenazione di risonanze e transiti che riporti un’informazione alla propria origine causale. Con una traccia incompleta e due orologi indipendenti resta da capire come riconoscere il ciclo.
+**Questione aperta.** Nelle visite successive allo stesso B si entra sempre dopo l’ultima uscita. Ma già alla prima visita, se un viaggiatore consegnasse ai muratori il disegno come progetto del ponte da cui quel disegno deriva, chi avrebbe progettato il ponte? Proponiamo di escludere ogni concatenazione di risonanze e transiti che riporti un’informazione alla propria origine causale. Con una traccia incompleta e due orologi indipendenti resta da capire quali passaggi appartengano davvero alla storia del disegno.
+
+### Il controllo prima della consegna
+
+Prima di consegnare un foglio da $p$ a $q$, si cerchi nel registro una via che **da $q$ riporti a $p$**. Si seguano anche i copisti, i messaggi e i mondi di passaggio. Per un registro inizialmente privo di cicli, la nuova consegna genera un ciclo se e solo se questa via esiste. Se i due eventi coincidono, basta il percorso di lunghezza zero.
+
+Con tre mondi, ogni coppia esaminata isolatamente può superare il controllo e il percorso intero può fallirlo. Se una parte della storia del disegno è incerta, si distinguano i passaggi provati da quelli soltanto possibili. Il [quaderno dei tre mondi](Quaderni/Causalita.md) contiene il caso in cui la decisione dipende da una sola testimonianza.
 
 ### La biblioteca
 
@@ -763,6 +846,18 @@ Una volta che la goccia è ferma, l’altezza è costante. Anche una forza che l
 | Il solo bordo della fontana si sposta rispetto ai riferimenti distanti | Un movimento della struttura | La deformazione del bordo dal moto dell’intera vasca |
 
 Si chiuda il registro prima della prova successiva. Si scriva quanto ci si aspetta di spendere raddoppiando la durata della sosta. Poi si ricominci presso un’altra fontana.
+
+### Per quanto tempo può restare sospesa?
+
+Supponiamo che il trasporto dissipi almeno $\gamma v^2$ per unità di tempo e la sosta almeno una potenza $P$. Con una salita di durata $\tau$ e una sosta di durata $s$, il bilancio minimo richiesto è
+
+$$
+B\geq mgh+\frac{\gamma h^2}{\tau}+Ps.
+$$
+
+Per un tragitto verticale a tratti il termine centrale è minimo a velocità costante. Questo spiega perché la stessa goccia, alla stessa altezza, possa costare di più quando la si solleva più in fretta.
+
+Nell’[esempio della fontana](Quaderni/Termodinamica.md), con un bilancio di 1,30 millijoule, una salita di due secondi lascia al massimo sei secondi di sospensione. Compiere la salita in un decimo di secondo oltrepassa il bilancio prima ancora della sosta. Questi limiti cambiano con l’attrito e con la potenza di mantenimento misurati sul posto.
 
 **Questione aperta.** Dobbiamo ancora ricavare l’accoppiamento fra intenzione, campo e materia del capitolo III, stabilire la conversione delle unità del capitolo II e determinare quali informazioni esiga una trasformazione reversibile. Queste pagine conservano il programma di una teoria unificata. La formula che lo soddisferà dovrà guadagnarsi il suo posto qui.
 

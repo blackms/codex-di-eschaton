@@ -20,6 +20,32 @@ Il *Codex* è il libro di scienze che si può trovare, prestare e annotare dentr
 | Un popolo che osserviamo e il rischio di interferire | [XII · Civiltà](Codex_di_Eschaton.md#c12) |
 | La legge unificata di scienza e magia | [XIII · La legge che cerchiamo](Codex_di_Eschaton.md#c13) |
 
+## Fisica matematica e Lean 4
+
+Il manoscritto contiene i risultati da usare in scena. I sette quaderni raccolgono le ipotesi, i passaggi matematici, gli esempi e le fonti scientifiche. Ogni quaderno indica quali enunciati sono formalizzati. Le dimostrazioni riguardano il modello precisato nel testo. L’esistenza del mana e dei varchi appartiene al mondo di gioco.
+
+| Problema | Quaderno | Modulo Lean |
+| --- | --- | --- |
+| Ricostruire il comando di un incantesimo dalle quadrature di un campo non lineare | [Il campo e il lavoro](Quaderni/Campo.md) | [Campo](Eschaton/Campo.lean) · [Scambio](Eschaton/Scambio.lean) |
+| Calcolare la durata massima della sospensione di una goccia | [Termodinamica fuori equilibrio](Quaderni/Termodinamica.md) | [Termodinamica](Eschaton/Termodinamica.lean) |
+| Separare parallasse, moto proprio ed errore di assetto | [Il collaudo di AXIOM](Quaderni/Astrometria.md) | [Astrometria](Eschaton/Astrometria.lean) |
+| Passare da un salto di curvatura alle tensioni e a un’ipotesi di costo | [Le due stanze](Quaderni/Sutura.md) | [Sutura](Eschaton/Sutura.lean) |
+| Calcolare l’errore ammissibile restando dentro il cono futuro | [Un picosecondo](Quaderni/Rientro.md) | [Rientro](Eschaton/Rientro.lean) |
+| Riconoscere un ciclo causale invisibile ai controlli per coppie | [Il disegno che precede il ponte](Quaderni/Causalita.md) | [Causalità](Eschaton/Causalita.lean) |
+| Distinguere le correlazioni quantistiche da un canale che trasmette una scelta | [La lanterna](Quaderni/Risonanza.md) | [Risonanza](Eschaton/Risonanza.lean) |
+
+### Come ripetere le verifiche
+
+Con [Elan](https://github.com/leanprover/elan), Git e Bash disponibili, dalla radice del repository eseguire `./verifica.sh`. Le versioni di Lean e Mathlib sono fissate a **4.37.1**. I riferimenti esatti delle dipendenze si trovano in [lake-manifest.json](lake-manifest.json). Per riusare i pacchetti già presenti si può eseguire `./verifica.sh --locale`.
+
+Lo script recupera la cache dei soli moduli matematici necessari e poi esegue tre controlli.
+
+1. `lake build` compila gli otto moduli importati da [Eschaton.lean](Eschaton.lean).
+2. `lake env lean Verifica.lean` controlla che i file della cartella siano importati, vieta nuovi assiomi e ispeziona le dipendenze dei teoremi compilati. Ammette soltanto i principi standard `propext`, `Classical.choice` e `Quot.sound`. Una prova incompleta che dipendesse da `sorryAx` fallirebbe il controllo.
+3. `lake env leanchecker -v Eschaton` ripete la verifica delle dichiarazioni dei moduli del progetto con il kernel di Lean.
+
+Il primo insieme di prove comprende **130 enunciati espliciti**. Il conteggio esclude i lemmi generati automaticamente. Per il contenuto matematico di ciascun risultato fanno fede la firma del teorema e le sue ipotesi.
+
 ## Al tavolo
 
 Chi trova il libro scrive sul risguardo un dettaglio della scena. Quando il volume passa a un personaggio che era altrove, si apre il terzo foglio di lavoro. Basta una penna o una nota nella cronaca della sessione. Ogni esemplare può così accumulare una storia diversa.

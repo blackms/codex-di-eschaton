@@ -19,6 +19,14 @@ Le misure, gli esempi di laboratorio e le scene nuove servono a formulare domand
 
 Per un intervallo di un picosecondo, il prodotto della velocità di riferimento del suono per la durata vale 0,343 nanometri. È una scala convenzionale che a quelle distanze non descrive il moto di una singola molecola. Il calcolo della luce dà circa 0,300 millimetri. Il limite di Landauer è applicato alla cancellazione irreversibile nelle condizioni indicate e lascia aperto il costo di conservare un ricordo.
 
+## Redazione matematica · 25 dicembre 2026
+
+Il [volume](Codex_di_Eschaton.md) conserva la voce di un testo consultabile a Eschaton. Le dimostrazioni più lunghe e la bibliografia specialistica sono raccolte nei [quaderni](README.md#fisica-matematica-e-lean-4). Alla fine di ogni quaderno si trovano i nomi delle dichiarazioni Lean pertinenti.
+
+Per leggere un risultato distinguere il fatto fisico di riferimento, la scelta di un modello per Eschaton e il teorema che ne segue. Ad esempio, la relazione geometrica di giunzione determina una tensione sotto le ipotesi dichiarate. Il costo in JA richiede una legge supplementare, qui proposta per poter confrontare due raccordi. Lean verifica la conseguenza di quella scelta. La taratura richiederebbe misure indipendenti.
+
+La lettera di una variabile ha significato locale. Nel quaderno dei tre mondi A è il mondo del ponte, nel capitolo XI è quello dell’illustratrice. Il segno della normale nella sutura è distinto dal tempo di rientro. Nella fontana la lettera della gravità ha un significato diverso dal coefficiente di risposta del campo coerente.
+
 ## Letture di fisica
 
 Le opere seguenti offrono strumenti matematici e fisici. Le proprietà del mana, la sutura di gioco, l’Ascensione e la Risonanza Informazionale Interuniversale sono ipotesi o leggi della finzione.
