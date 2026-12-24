@@ -112,7 +112,7 @@ Si tolga da una camera l’acqua, poi l’aria, poi ogni oggetto rimasto. Un pra
 **Legge locale.** Chiamiamo *mana* l’energia che interviene nelle trasformazioni arcane. Ne esprimiamo la quantità in joule arcani, abbreviati JA. La densità $u$ indica quanta energia arcana corrisponde a un volume. La potenza $P$ indica quanta ne viene trasferita per unità di tempo.
 
 $$
-E_\Omega=\int_\Omega u\,dV,\qquad P=\frac{dE_{\mathrm{trasferita}}}{dt}.
+E_\Omega=\int_\Omega u\thinspace{}dV,\qquad P=\frac{dE_{\mathrm{trasferita}}}{dt}.
 $$
 
 In un ambiente uniforme il primo conto si riduce a $E_\Omega=uV$. Conoscere il contenuto di un volume lascia aperte due questioni. Quanta energia se ne può ricavare per un dato lavoro? A quale velocità può riceverla ciò che vogliamo trasformare?
@@ -122,7 +122,7 @@ In un ambiente uniforme il primo conto si riduce a $E_\Omega=uV$. Conoscere il c
 | Proprietà | Faerûn | KZ-01 |
 | --- | --- | --- |
 | Sede dell’energia arcana | Trama che attraversa lo spazio | Stato fondamentale del vuoto |
-| Densità di riferimento | $10^{12}\,\mathrm{JA/m^3}$ | $10^{36}\,\mathrm{JA/m^3}$ |
+| Densità di riferimento | $10^{12}\thinspace{}\mathrm{JA/m^3}$ | $10^{36}\thinspace{}\mathrm{JA/m^3}$ |
 | Quando aumenta la richiesta | Il flusso locale ha un limite | Il Nucleo di Potenziale Infinito reintegra la disponibilità del campo |
 | Conseguenza per il praticante | Occorre tener conto della capacità della Trama | Occorre sapere che cosa il bersaglio farà dell’energia ricevuta |
 
@@ -168,10 +168,10 @@ Un incantesimo specifica una trasformazione del mondo. Il mana alimenta il passa
 **Ipotesi di lavoro.** Sia $s$ lo stato misurabile del sistema. Con $F$ indichiamo la sua evoluzione quando lo lasciamo a sé, con $a(t)$ il comando del praticante e con $G$ il modo in cui quel comando si accoppia al sistema nel campo locale $u$. Cerchiamo una legge della forma
 
 $$
-\frac{ds}{dt}=F(s,t)+G(s,u,t)\,a(t).
+\frac{ds}{dt}=F(s,t)+G(s,u,t)\thinspace{}a(t).
 $$
 
-Questa scrittura indica il termine che ci manca. Due prove nelle medesime condizioni iniziali, di cui una lasciata libera, permettono di stimare all’inizio la differenza $G\,a$. Per ricostruire $G$ occorre variare i comandi noti e gli stati di partenza. Nel bicchiere si possono misurare la massa d’acqua e la temperatura. Se il praticante chiede un volume preciso, un’acqua più calda può soddisfare il comando con una massa diversa.
+Questa scrittura indica il termine che ci manca. Due prove nelle medesime condizioni iniziali, di cui una lasciata libera, permettono di stimare all’inizio la differenza $G\thinspace{}a$. Per ricostruire $G$ occorre variare i comandi noti e gli stati di partenza. Nel bicchiere si possono misurare la massa d’acqua e la temperatura. Se il praticante chiede un volume preciso, un’acqua più calda può soddisfare il comando con una massa diversa.
 
 ### Tre fenomeni elementali
 
@@ -225,7 +225,7 @@ Due stelle gemelle possono apparire come un solo punto. Se una delle due perde l
 
 ### Dalle nebulose alle rocce
 
-Fra le strutture diffuse di KZ-01 si incontrano nebulose di mana puro. Anche al vuoto si attribuisce una densità di energia arcana di $10^{36}\,\mathrm{JA/m^3}$. Per descrivere quanto una nebulosa si distingua dal fondo occorre precisare quale grandezza si misura in entrambi e con quale metodo. La sola luminosità di un lembo di nube lascia incerto perfino il suo spessore lungo la linea di vista.
+Fra le strutture diffuse di KZ-01 si incontrano nebulose di mana puro. Anche al vuoto si attribuisce una densità di energia arcana di $10^{36}\thinspace{}\mathrm{JA/m^3}$. Per descrivere quanto una nebulosa si distingua dal fondo occorre precisare quale grandezza si misura in entrambi e con quale metodo. La sola luminosità di un lembo di nube lascia incerto perfino il suo spessore lungo la linea di vista.
 
 Per molti calcoli bastano le leggi familiari della gravità e della termodinamica. Poiché ammettono modifiche locali, prima di stimare la pressione alla base di una montagna conviene misurare sul posto quanto pesa un campione di massa nota. E prima di attribuire una frattura al gelo occorre sapere se la materia che riempie la crepa si dilati o si contragga solidificando.
 
@@ -270,7 +270,7 @@ Conviene dunque confrontare, a parità di anni di residenza osservabili in entra
 **Ipotesi.** Indichiamo con $u_i$ la densità di energia magica nel tratto $i$ del percorso del residente, con $\Delta\tau_i$ il tempo proprio che vi trascorre e con $u_0$ la densità di riferimento di KZ-01. Dividiamo il viaggio in tratti a densità pressoché costante. Una prima stima dell’esposizione cumulata $D$ e della durata equivalente $\tau_{\mathrm{eq}}$ è
 
 $$
-D=\sum_i u_i\,\Delta\tau_i,\qquad \tau_{\mathrm{eq}}=\frac{D}{u_0}.
+D=\sum_i u_i\thinspace{}\Delta\tau_i,\qquad \tau_{\mathrm{eq}}=\frac{D}{u_0}.
 $$
 
 L’esposizione ha le dimensioni di una densità di energia moltiplicata per un tempo. La durata equivalente dice quanti anni alla densità di riferimento darebbero lo stesso valore di $D$.
@@ -438,7 +438,7 @@ La domanda presuppone che vi sia, nell’altro universo, un istante preciso che 
 La metrica $g$ permette di calcolare l’intervallo fra due eventi infinitamente vicini a partire dalle differenze delle loro coordinate $dx^\mu$.
 
 $$
-ds^2=g_{\mu\nu}\,dx^\mu dx^\nu
+ds^2=g_{\mu\nu}\thinspace{}dx^\mu dx^\nu
 $$
 
 La segnatura indica quanti segni di ciascun tipo compaiono riducendo la metrica a forma diagonale in un punto. Per sapere dove possa condurre un lungo viaggio occorre poi esaminare come le regioni del mondo si congiungono fra loro.
@@ -486,7 +486,7 @@ Attraversando a un metro al secondo una porta ordinaria, un corpo profondo mezzo
 
 Si raccorda perciò l’intero volume del corpo su una sezione spaziale di $A$ al volume corrispondente in $B$. Il taglio tridimensionale trasferisce insieme il naso, la nuca e tutto ciò che sta fra i due. La sutura d’andata si richiude. Per il ritorno si apre una seconda giunzione. L’ancoraggio di fase conserva la firma locale di $x_n$ e permette di fissare il rientro a casa in $x_n+\varepsilon$.
 
-**Ipotesi.** Per un viaggio breve si potrebbe mantenere aperto un solo ponte. A ciascun estremo, un orologio che segua la normale alle sezioni misurerebbe $d\tau=N\,dt$, dove $t$ è il parametro comune del ponte e $N$ la funzione di lapse. Per ottenere un lungo soggiorno con una breve assenza servirebbe un’enorme variazione del lapse fra i due estremi. A rapporto costante si avrebbe $N_A/N_B=\varepsilon/\Delta\tau_B$. Nel transito a due tagli i tempi intermedi restano indipendenti.
+**Ipotesi.** Per un viaggio breve si potrebbe mantenere aperto un solo ponte. A ciascun estremo, un orologio che segua la normale alle sezioni misurerebbe $d\tau=N\thinspace{}dt$, dove $t$ è il parametro comune del ponte e $N$ la funzione di lapse. Per ottenere un lungo soggiorno con una breve assenza servirebbe un’enorme variazione del lapse fra i due estremi. A rapporto costante si avrebbe $N_A/N_B=\varepsilon/\Delta\tau_B$. Nel transito a due tagli i tempi intermedi restano indipendenti.
 
 ### Quanto dura un’assenza infinitesima?
 
@@ -497,11 +497,11 @@ $$
 \qquad \varepsilon>\frac{|\Delta r_A|}{c}
 $$
 
-**Misura.** Per $\varepsilon=1\,\mathrm{ps}=10^{-12}\,\mathrm{s}$ la luce percorre $c\varepsilon\simeq0{,}30\,\mathrm{mm}$. Lo scarto deve essere strettamente inferiore al cammino della luce. Per un rientro impercettibile si controlla anche la sagoma. Un dito piegato di un millimetro sfugge alla stessa tolleranza anche col baricentro al posto giusto. Se il viaggiatore è cresciuto, la firma identifica l’istante di partenza ma non gli restituisce la statura di allora. Si riallineano inoltre la postura e la quantità di moto, con $\Delta p_A\to0$. Fango sulle scarpe, uno strappo o una ferita visibile possono rivelare il viaggio al primo sguardo successivo.
+**Misura.** Per $\varepsilon=1\thinspace{}\mathrm{ps}=10^{-12}\thinspace{}\mathrm{s}$ la luce percorre $c\varepsilon\simeq0{,}30\thinspace{}\mathrm{mm}$. Lo scarto deve essere strettamente inferiore al cammino della luce. Per un rientro impercettibile si controlla anche la sagoma. Un dito piegato di un millimetro sfugge alla stessa tolleranza anche col baricentro al posto giusto. Se il viaggiatore è cresciuto, la firma identifica l’istante di partenza ma non gli restituisce la statura di allora. Si riallineano inoltre la postura e la quantità di moto, con $\Delta p_A\to0$. Fango sulle scarpe, uno strappo o una ferita visibile possono rivelare il viaggio al primo sguardo successivo.
 
-Il modello continuo si arresta alla scala di Planck, circa $5{,}39\times10^{-44}\,\mathrm{s}$. Per una stanza con aria a temperatura ambiente si sceglie un intervallo molto minore di un microsecondo come precauzione acustica. A $343\,\mathrm{m/s}$ la scala $c_s\varepsilon$ vale appena $0{,}343\,\mathrm{nm}$ in un picosecondo. A questa scala la stima acustica offre solo un ordine di grandezza. Il moto delle singole molecole richiede una descrizione diversa.
+Il modello continuo si arresta alla scala di Planck, circa $5{,}39\times10^{-44}\thinspace{}\mathrm{s}$. Per una stanza con aria a temperatura ambiente si sceglie un intervallo molto minore di un microsecondo come precauzione acustica. A $343\thinspace{}\mathrm{m/s}$ la scala $c_s\varepsilon$ vale appena $0{,}343\thinspace{}\mathrm{nm}$ in un picosecondo. A questa scala la stima acustica offre solo un ordine di grandezza. Il moto delle singole molecole richiede una descrizione diversa.
 
-Se per tutto il picosecondo mancasse la luce riflessa dal viso, su un tempo di integrazione visiva di $15\,\mathrm{ms}$ la frazione di luce perduta a illuminazione costante sarebbe $\varepsilon/\tau_{\mathrm{vis}}\simeq6{,}7\times10^{-11}$. La stima suggerisce un’assenza impercettibile a un occhio umano nelle condizioni considerate. Altri sensi e altri strumenti hanno tempi di risposta propri.
+Se per tutto il picosecondo mancasse la luce riflessa dal viso, su un tempo di integrazione visiva di $15\thinspace{}\mathrm{ms}$ la frazione di luce perduta a illuminazione costante sarebbe $\varepsilon/\tau_{\mathrm{vis}}\simeq6{,}7\times10^{-11}$. La stima suggerisce un’assenza impercettibile a un occhio umano nelle condizioni considerate. Altri sensi e altri strumenti hanno tempi di risposta propri.
 
 **Ipotesi.** Nella sutura conservativa la massa gravitazionale e la carica elettrica netta restano invariate dal lato di $A$ fra partenza e rientro. Dove è definita la massa ADM, scriviamo $\Delta M_{\mathrm{ADM}}=0$. Il silenzio della stanza e la continuità dell’immagine, da soli, non bastano a provarlo.
 
@@ -520,7 +520,7 @@ $$
 In una colonna distinta si annota la durata misurata dall’orologio del viaggiatore lungo il percorso $\gamma$ in $B$.
 
 $$
-\Delta\tau_B=\frac1c\int_\gamma\sqrt{-g_{\mu\nu}\,dx^\mu dx^\nu}
+\Delta\tau_B=\frac1c\int_\gamma\sqrt{-g_{\mu\nu}\thinspace{}dx^\mu dx^\nu}
 $$
 
 Sommando le sole assenze, per $N$ viaggi con transiti istantanei e uguale intervallo di ritorno, si ha
@@ -589,10 +589,10 @@ Anche Eschaton potrebbe occupare il posto di B. Fra le tante cose che un autore 
 Per distinguere quanto può essere giunto in A da quanto vi ha preso forma, proponiamo la relazione
 
 $$
-\mathcal{O}_A=\mathcal{D}_A\!\left(\mathcal{T}_{B\to A}(\mathcal{I}_B)+\eta\right).
+\mathcal{O}_A=\mathcal{D}_A\left(\mathcal{T}_{B\to A}(\mathcal{I}_B)+\eta\right).
 $$
 
-La configurazione $\mathcal{I}_B$ comprende il ponte, il fiume e ciò che vi accade. La trasmissione $\mathcal{T}_{B\to A}$ ne conserva alcuni aspetti, ai quali si aggiunge il rumore $\eta$. La memoria, la cultura e il mestiere dell’autrice intervengono nella rielaborazione $\mathcal{D}_A$ da cui nasce l’opera $\mathcal{O}_A$.
+La configurazione di partenza in B comprende il ponte, il fiume e ciò che vi accade. Durante il passaggio da B ad A si conservano alcuni aspetti della scena, ai quali si aggiunge il rumore $\eta$. La memoria, la cultura e il mestiere dell’autrice intervengono nella rielaborazione da cui nasce l’opera in A.
 
 In un manga, fra due vignette, una bambina si tuffa sotto il terzo arco e riemerge davanti alla casa della nonna. In un libro un incantesimo ha tolto alla pietra il suo riflesso. In un film o in un anime la cinepresa potrebbe seguire la bambina lungo il parapetto. Per un passo lei corre ancora e la sua immagine nell’acqua è già sparita. La durata di quel passo appartiene a chi racconta.
 
@@ -617,11 +617,11 @@ Nell’ultimo caso le forme umanoidi sono proiezioni di reti neurali quantistich
 **Misura.** Alla ricezione $x_n$ in A e alla possibile sorgente $x_m$ in B, ciascuna sul proprio orologio, associamo l’intensità ipotetica
 
 $$
-\Gamma_{AB}(x_n,x_m)=\Gamma_0\exp\!\left(-\frac{w_{AB}}{w_0}\right)\mathcal{C}_{AB},
+\Gamma_{AB}(x_n,x_m)=\Gamma_0\exp\left(-\frac{w_{AB}}{w_0}\right)\mathcal{C}_{AB},
 \qquad 0\leq\mathcal{C}_{AB}\leq1.
 $$
 
-L’impedenza di correlazione topologica $w_{AB}\geq0$ si misura in unità di $w_0>0$. Per $w_{AB}=w_0$ e compatibilità massima resta circa il $36{,}8\%$ dell’intensità di riferimento $\Gamma_0$. Dimezzando la compatibilità resta il $18{,}4\%$. Quando $\mathcal{C}_{AB}=0$ l’accoppiamento si annulla.
+L’impedenza di correlazione topologica $w_{AB}\geq0$ si confronta con una scala positiva $w_0$. Per $w_{AB}=w_0$ e compatibilità massima resta circa il 36,8% dell’intensità di riferimento $\Gamma_0$. Dimezzando la compatibilità resta il 18,4%. Quando $\mathcal{C}_{AB}=0$ l’accoppiamento si annulla.
 
 La frequenza degli episodi richiede una stima distinta. Potrebbe la maggior parte delle opere conservare almeno una traccia? Se durante la composizione si presentassero $N$ occasioni indipendenti, ciascuna con probabilità $p$ di lasciare una traccia nell’opera finita, si avrebbe
 
@@ -629,7 +629,7 @@ $$
 P(\text{almeno una traccia})=1-(1-p)^N.
 $$
 
-Con $p=1\%$ e $N=70$ si otterrebbe circa il $50{,}5\%$. Sono valori d’esempio. Settanta tentativi di ridisegnare lo stesso ricordo potrebbero contare per uno. Per estendere il risultato alle opere di un’intera cultura occorrerebbe stimare come variano $p$ e $N$ da un’opera all’altra e verificare l’indipendenza degli episodi.
+Con $p=0{,}01$ e $N=70$ si otterrebbe circa il 50,5%. Sono valori d’esempio. Settanta tentativi di ridisegnare lo stesso ricordo potrebbero contare per uno. Per estendere il risultato alle opere di un’intera cultura occorrerebbe stimare come variano $p$ e $N$ da un’opera all’altra e verificare l’indipendenza degli episodi.
 
 ### I tre disegni
 
@@ -749,7 +749,7 @@ $$
 \Delta U=mgh.
 $$
 
-Un grammo sollevato di dieci centimetri, con $g=9{,}8\,\mathrm{m/s^2}$, acquista circa $0{,}00098$ joule. Sono i joule meccanici del capitolo II. Da questo conto mancano ancora la separazione della goccia dalla superficie, la variazione della sua forma e tutto ciò che accade all’aria e al campo.
+Un grammo sollevato di dieci centimetri, con $g=9{,}8\thinspace{}\mathrm{m/s^2}$, acquista circa $0{,}00098$ joule. Sono i joule meccanici del capitolo II. Da questo conto mancano ancora la separazione della goccia dalla superficie, la variazione della sua forma e tutto ciò che accade all’aria e al campo.
 
 Una volta che la goccia è ferma, l’altezza è costante. Anche una forza che la sostenga per un’ora compie lavoro meccanico nullo sulla goccia immobile. È possibile che all’incantatore quell’ora costi fatica. La differenza fra i due conti offre un modo di interrogare il meccanismo che sostiene l’incanto.
 
